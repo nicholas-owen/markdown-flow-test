@@ -14,3 +14,4 @@ sequenceDiagram
     Alice->>Bob: Hello
     Bob-->>Alice: Hi there
 ```
+Today is Tuesday
