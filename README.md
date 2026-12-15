@@ -15,3 +15,6 @@ sequenceDiagram
     Bob-->>Alice: Hi there
 ```
 Today is Tuesday
+
+
+I hope that we are able to work nicely on GitHub.com
